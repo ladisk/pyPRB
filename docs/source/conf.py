@@ -61,7 +61,6 @@ napoleon_custom_sections = ['Tags', 'Main methods']
 
 autodoc_default_options = {
     'members': True,
-    'private-members': True,
     'special-members': '__init__, __call__, __setattr__',
     'member-order': 'bysource',
     'show-inheritance': None,

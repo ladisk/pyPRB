@@ -1,6 +1,16 @@
 Changelog
 =========
 
+1.1.1 (2026-12-31)
+------------------
+
+Documentation only; the code of the package is unchanged.
+
+* The API documentation lists only the public interface; private members are
+  left out.
+* The project links on PyPI and the README point to the documentation on
+  Read the Docs (https://pyprb.readthedocs.io).
+
 1.1.0 (2026-11-14)
 ------------------
 
